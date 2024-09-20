@@ -12,7 +12,7 @@ Welcome to the **SmartPi-GPIO** documentation. This library allows you to contro
 7. [Activate Interfaces Script](https://github.com/adnroboticsfr/smartpi-gpio/wiki/7.-Activate-Interfaces-Script)
 8. [CLI Commands](https://github.com/adnroboticsfr/smartpi-gpio/wiki/8.-CLI-Commands)
 9. [Contributing](https://github.com/adnroboticsfr/smartpi-gpio/wiki/9.-Contributing)
-10. [License](https://github.com/adnroboticsfr/smartpi-gpio/wiki/9.-License)
+10. [License](https://github.com/adnroboticsfr/smartpi-gpio/wiki/10.-License)
 
 ---
 

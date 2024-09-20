@@ -15,8 +15,4 @@ Welcome to the **SmartPi-GPIO** documentation. This library allows you to contro
 
 ---
 
-## 1.  Introduction
 
-**SmartPi-GPIO** is a Python library that simplifies the control of GPIO interfaces on the Smart Pi One. It supports various communication protocols such as I2C, UART, SPI, and PWM. Additionally, it includes a helper script `activate_interfaces.sh` that makes it easy to enable or disable specific GPIO interfaces.
-
-Continue reading to learn how to install, update, and use SmartPi-GPIO.

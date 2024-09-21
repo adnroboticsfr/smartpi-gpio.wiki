@@ -1,6 +1,6 @@
 # SmartPi-GPIO Documentation
 
-Welcome to the **SmartPi-GPIO** documentation. This library allows you to control and manage GPIO interfaces on the Smart Pi One.
+Welcome to the **SmartPi-GPIO** documentation for Smart Pi One - Yumi. This library allows you to control and manage GPIO interfaces on the Smart Pi One.
 
 ## Table of Contents
 1. [Introduction](https://github.com/adnroboticsfr/smartpi-gpio/wiki/1.--Introduction)

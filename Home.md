@@ -1,7 +1,7 @@
 # SmartPi-GPIO Documentation
 
 Welcome to the **SmartPi-GPIO** documentation for the [Smart Pi One](https://wanhao-europe.com/collections/yumi-smart-pi-nano-computer-diy/products/yumi-smart-pi-one-1g-ddr3-processeur-h3-allwinner) SBC from Yumi. This library allows you to control and manage the GPIO interfaces on the Smart Pi One.
-
+![Smart Pi One - Yumi](https://github.com/adnroboticsfr/smartpi-gpio/blob/main/img/smart-pi-one-smartpi-gpio.webp)
 ## Table of Contents
 1. [Introduction](https://github.com/adnroboticsfr/smartpi-gpio/wiki/1.--Introduction)
 2. [Requirements](https://github.com/adnroboticsfr/smartpi-gpio/wiki/2.-Requirements)
